@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platformer Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="game"></canvas>
+
+    <!-- Главное меню паузы -->
+    <div id="pauseMenu" class="overlay">
+        <div class="menuBox">
+            <h1>⏸ ПАУЗА</h1>
+            <button id="resumeBtn">▶ Продолжить</button>
+            <button id="settingsBtn">⚙ Настройки</button>
+        </div>
+    </div>
+
+    <!-- Меню настроек -->
+    <div id="settingsMenu" class="overlay">
+        <div class="menuBox">
+            <h1>⚙ НАСТРОЙКИ</h1>
+            <div class="setting-item">
+                <p>🎵 Музыка</p>
+                <input type="range" id="musicVolume" min="0" max="1" step="0.1" value="0.5">
+            </div>
+            <div class="setting-item">
+                <p>🔊 Эффекты</p>
+                <input type="range" id="sfxVolume" min="0" max="1" step="0.1" value="0.5">
+            </div>
+            <br>
+            <button id="backBtn">⬅ Назад</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
